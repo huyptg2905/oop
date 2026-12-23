@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 3 – Vẽ hình bằng đối tượng</title>
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <h1>Vẽ hình bằng đối tượng</h1>
+    <p>
+        <label for="shape">Loại hình:</label>
+        <select id="shape">
+            <option value="circle">Hình tròn</option>
+            <option value="square">Hình vuông</option>
+        </select>
+        <label for="x">x:</label>
+        <input type="number" id="x" value="80" style="width: 60px">
+        <label for="y">y:</label>
+        <input type="number" id="y" value="100" style="width: 60px">
+        <label for="size">Kích thước:</label>
+        <input type="number" id="size" value="40" style="width: 60px">
+        <label for="color">Màu:</label>
+        <input type="color" id="color" value="#f26b2a">
+    </p>
+    <p>
+        <button type="button" id="btn-add">Thêm hình</button>
+        <button type="button" id="btn-undo">Xoá hình cuối</button>
+        <button type="button" id="btn-clear">Xoá tất cả</button>
+    </p>
+    <canvas id="board" width="400" height="250" style="border: 1px solid #000000;"></canvas>
+    <pre id="result"></pre>
+</body>
+
+</html>
