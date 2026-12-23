@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 2 – Tài khoản ngân hàng</title>
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <h1>Tài khoản ngân hàng</h1>
+    <p>
+        <label for="owner">Chủ tài khoản:</label>
+        <input type="text" id="owner" placeholder="Nguyễn Văn An">
+        <button type="button" id="btn-open">Mở tài khoản</button>
+    </p>
+    <p>
+        <label for="amount">Số tiền (đ):</label>
+        <input type="number" id="amount" min="1">
+        <button type="button" id="btn-deposit">Nạp tiền</button>
+        <button type="button" id="btn-withdraw">Rút tiền</button>
+        <button type="button" id="btn-history">Xem lịch sử</button>
+    </p>
+    <pre id="result"></pre>
+</body>
+
+</html>

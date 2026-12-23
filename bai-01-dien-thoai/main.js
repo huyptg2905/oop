@@ -76,4 +76,4 @@ detailButton.addEventListener("click", function () {
         text += "\nĐọc bằng ngoặc vuông: phone[\"battery\"] = " + phone["battery"];
         resultElement.textContent = text;
     }
-});
+});     
