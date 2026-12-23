@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 1 – Lớp Phone</title>
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <h1>Điện thoại của tôi</h1>
+    <p>
+        <label for="brand">Hãng:</label>
+        <input type="text" id="brand" placeholder="Apple">
+        <label for="model">Mẫu máy:</label>
+        <input type="text" id="model" placeholder="iPhone 15">
+        <label for="battery">Pin (%):</label>
+        <input type="number" id="battery" min="0" max="100">
+        <button type="button" id="btn-create">Tạo điện thoại</button>
+    </p>
+    <p>
+        <label for="number">Số cần gọi:</label>
+        <input type="text" id="number" placeholder="0901 234 567">
+        <button type="button" id="btn-call">Gọi</button>
+        <button type="button" id="btn-charge">Sạc pin</button>
+        <button type="button" id="btn-detail">Xem thuộc tính</button>
+    </p>
+    <pre id="result"></pre>
+</body>
+
+</html>
