@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 4 – Lớp Student</title>
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <h1>Bảng điểm học viên</h1>
+    <section>
+        <h2>Thêm học viên</h2>
+
+        <label for="studentId">Mã học viên:</label>
+        <input type="text" id="studentId" placeholder="hv01">
+
+        <label for="studentName">Họ tên:</label>
+        <input type="text" id="studentName" placeholder="Nguyễn Văn An">
+
+        <button type="button" id="btnAddStudent">Thêm học viên</button>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Thêm điểm</h2>
+
+        <label for="scoreStudentId">Mã học viên:</label>
+        <input type="text" id="scoreStudentId" placeholder="HV01">
+
+        <label for="studentScore">Điểm:</label>
+        <input type="number" id="studentScore" min="0" max="10" step="any" placeholder="8.5">
+
+        <button type="button" id="btnAddScore">Thêm điểm</button>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Thông báo</h2>
+        <p id="message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section>
+        <h2>Danh sách học viên</h2>
+        <pre id="studentList"></pre>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Biểu đồ điểm trung bình</h2>
+
+        <canvas id="scoreChart" width="500" height="260" style="border: 1px solid #ccc;">Trình duyệt không hỗ trợ
+            Canvas.</canvas>
+    </section>
+</body>
+
+</html>
